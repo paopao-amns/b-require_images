@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+
+# Downloaded images (版权归 B站/UP主所有，不上传)
+bilibili_images/
+images/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# Debug files
+debug.html
+
+# CSV exports
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
