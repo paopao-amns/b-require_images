@@ -3,7 +3,13 @@ venv/
 
 # Downloaded images (版权归 B站/UP主所有，不上传)
 bilibili_images/
+bangumi_images/
+job51_images/
 images/
+videos/
+
+# Sensitive — contains login cookies, DO NOT commit
+bilibili_cookies.txt
 
 # Python cache
 __pycache__/
